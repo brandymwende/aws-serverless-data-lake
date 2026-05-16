@@ -1,0 +1,27 @@
+# macOS noise
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# VS Code
+.vscode/
+
+# Python (in case you write any Python scripts later)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sensitive — never commit AWS credentials
+.env
+*.pem
+aws-credentials*
+*.csv.tmp
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.inissssss
